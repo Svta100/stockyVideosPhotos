@@ -1,2 +1,0 @@
-# stockyVideosPhotos
-Sale Images Photos
