@@ -1,1 +1,0 @@
-import{Da as a,Wa as s,Xa as n,gb as o}from"./chunk-7PSY6BWR.js";var i=class t{static \u0275fac=function(e){return new(e||t)};static \u0275cmp=a({type:t,selectors:[["app-faqs"]],decls:2,vars:0,template:function(e,m){e&1&&(s(0,"p"),o(1,"faqs works!"),n())},encapsulation:2})};export{i as Faqs};

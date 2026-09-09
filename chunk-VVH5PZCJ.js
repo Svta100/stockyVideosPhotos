@@ -1,1 +1,0 @@
-import{Da as n,Ya as o}from"./chunk-7PSY6BWR.js";var s=class e{static \u0275fac=function(t){return new(t||e)};static \u0275cmp=n({type:e,selectors:[["app-contactus"]],decls:2,vars:0,consts:[[1,"breadcrumb-section"]],template:function(t,a){t&1&&o(0,"section",0)(1,"section")},encapsulation:2})};export{s as Contactus};
