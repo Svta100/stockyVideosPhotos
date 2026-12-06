@@ -1,0 +1,1 @@
+import{Ja as t}from"./chunk-DOB3PI57.js";var i=class r{transform(e){return e?e.replace(/\s+/g,"-"):""}static \u0275fac=function(n){return new(n||r)};static \u0275pipe=t({name:"spaceRemove",type:r,pure:!0})};export{i as a};
