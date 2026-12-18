@@ -1,1 +1,0 @@
-import{Ja as t}from"./chunk-DOB3PI57.js";var i=class r{transform(e){if(!e)return"";try{return new URL(e).pathname.split("/").filter(Boolean).pop()?.replace(/-\d+$/,"").replace(/-/g," ")??""}catch{return""}}static \u0275fac=function(n){return new(n||r)};static \u0275pipe=t({name:"videoTitle",type:r,pure:!0})};export{i as a};
